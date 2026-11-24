@@ -675,24 +675,6 @@
     "category": "off",
     "color": "#dc2626"
   },
-  "2027-02-01": {
-    "text": "待機日",
-    "location": "堺筋本町駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "custom",
-    "color": "#d357fe"
-  },
-  "2027-02-02": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
   "2027-02-04": {
     "text": "青山台中学校",
     "location": "北千里駅",
@@ -1081,6 +1063,24 @@
     "color": "#01c7fc"
   },
   "2027-02-22": {
+    "text": "青山台中学校",
+    "location": "北千里駅",
+    "isAllDay": false,
+    "startTime": "08:30",
+    "endTime": "17:00",
+    "category": "jhs",
+    "color": "#d97706"
+  },
+  "2027-02-02": {
+    "text": "待機日",
+    "location": "堺筋本町駅",
+    "isAllDay": false,
+    "startTime": "08:30",
+    "endTime": "17:00",
+    "category": "custom",
+    "color": "#d357fe"
+  },
+  "2027-02-01": {
     "text": "青山台中学校",
     "location": "北千里駅",
     "isAllDay": false,
