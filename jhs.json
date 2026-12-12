@@ -440,6 +440,17 @@
     "color": "#d97706"
   },
 
+  "2027-03-01": {
+
+    "text": "青山台中学校",
+    "location": "北千里駅",
+    "isAllDay": false,
+    "startTime": "08:30",
+    "endTime": "17:00",
+    "category": "jhs",
+    "color": "#d97706"
+  },
+
   "2027-03-02": {
 
     "text": "青山台中学校",
